@@ -31,7 +31,7 @@
 <!--START_SECTION:waka-->
 
 ```go
-From: 12 August 2019 - To: 14 December 2026
+From: 12 August 2019 - To: 15 December 2026
 
 Total Time: 4,159 hrs 20 mins
 
